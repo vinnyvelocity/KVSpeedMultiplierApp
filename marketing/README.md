@@ -75,6 +75,9 @@ If you use a block theme without Additional CSS, put the CSS in a child theme's
   template for the sales page.
 - Sticky theme headers can cover the in-page nav links. The section anchors already
   include `scroll-margin-top: 90px`; raise it if your header is taller.
+- In a classic theme that shows a thin horizontal scrollbar, add
+  `body { overflow-x: hidden; }` next to the page CSS. Block themes already handle
+  the full-width technique the page uses.
 - The page uses the system font stack, so it looks the same everywhere with no font
   download. If your site already loads Inter, it will be used automatically.
 - Dark-only by design, matching the app. It is not affected by a theme's dark mode.

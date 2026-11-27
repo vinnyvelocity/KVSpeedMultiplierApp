@@ -1,0 +1,18 @@
+# Local configuration (credentials)
+config.php
+
+# Runtime data
+storage/*
+!storage/.gitkeep
+!storage/.htaccess
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/

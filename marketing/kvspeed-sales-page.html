@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KVSpeed Multiplier — multiply what you get done</title>
+<meta name="description" content="KVSpeed turns the skills, projects and businesses you want to accelerate into focused AI speed plans, then feeds you the automation breakthroughs that make them real.">
+<meta name="theme-color" content="#080a0d">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #080a0d; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     KVSpeed Multiplier — sales page
+     1. Find & replace  https://YOUR-APP-URL  with your app address
+        (three places: Start free ×2, Sign in ×2).
+     2. Paste the block below into WordPress. See marketing/README.md.
+     ============================================================ -->
+
+<!-- COPY-START -->
+<div class="kvsp">
+<style>
+/* =========================================================
+   KVSpeed sales page — all rules scoped under .kvsp so a
+   WordPress theme cannot leak in or out.
+   ========================================================= */
+.kvsp {
+  --kv-bg: #080a0d;
+  --kv-bg-2: #0b0e12;
+  --kv-panel: #11151a;
+  --kv-panel-2: #151a20;
+  --kv-line: #232a33;
+  --kv-line-2: #303a45;
+  --kv-text: #e9edf2;
+  --kv-soft: #d3dae2;
+  --kv-muted: #99a4b0;
+  --kv-faint: #7f8b98;
+  --kv-lime: #caf95f;
+  --kv-lime-2: #ddff7a;
+  --kv-lime-soft: rgba(202, 249, 95, .1);
+  --kv-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --kv-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  position: relative;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  overflow: hidden;
+  background:
+    radial-gradient(1000px 600px at 82% -5%, rgba(202, 249, 95, .07), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(127, 196, 255, .025), transparent 65%),
+    var(--kv-bg);
+  color: var(--kv-text);
+  font: 15px/1.6 var(--kv-sans);
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+}
+.kvsp, .kvsp *, .kvsp *::before, .kvsp *::after { box-sizing: border-box; }
+.kvsp h1, .kvsp h2, .kvsp h3, .kvsp h4 {
+  margin: 0; padding: 0;
+  font-family: var(--kv-sans);
+  font-weight: 650; line-height: 1.2; letter-spacing: -.025em;
+  color: var(--kv-text);
+  text-transform: none;
+}
+.kvsp p { margin: 0; padding: 0; }
+.kvsp a { color: inherit; text-decoration: none; }
+.kvsp ul, .kvsp ol { margin: 0; padding: 0; list-style: none; }
+.kvsp li { margin: 0; }
+.kvsp img, .kvsp svg { display: block; max-width: 100%; }
+.kvsp .kv-ic { width: 18px; height: 18px; flex: none; }
+.kvsp ::selection { background: rgba(202, 249, 95, .28); color: #fff; }
+
+.kv-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- brand ---------- */
+.kv-brand { display: inline-flex; align-items: center; gap: 11px; }
+.kv-mark {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border-radius: 11px; background: linear-gradient(145deg, var(--kv-lime-2), var(--kv-lime));
+  color: #0a0c0f; font-size: 13px; font-weight: 900; letter-spacing: -.04em;
+  box-shadow: 0 8px 22px -12px rgba(202, 249, 95, .8);
+}
+.kv-type { display: flex; flex-direction: column; line-height: 1.05; }
+.kv-type strong { font-size: 15.5px; font-weight: 700; letter-spacing: -.015em; }
+.kv-type small { font-size: 8.5px; font-weight: 700; letter-spacing: .2em; color: var(--kv-faint); margin-top: 3px; }
+
+/* ---------- nav ---------- */
+.kv-nav { border-bottom: 1px solid rgba(35, 42, 51, .7); background: rgba(8, 10, 13, .72); }
+.kv-nav-in { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 15px; padding-bottom: 15px; }
+.kv-links { display: flex; align-items: center; gap: 25px; }
+.kv-links a { font-size: 12.5px; color: var(--kv-muted); }
+.kv-links a:hover { color: var(--kv-text); }
+.kv-nav-actions { display: flex; align-items: center; gap: 8px; }
+
+/* ---------- buttons ---------- */
+.kvsp a.kv-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 9px 14px; border-radius: 9px;
+  border: 1px solid transparent;
+  font-size: 13px; font-weight: 600; line-height: 1.3;
+  color: var(--kv-text); white-space: nowrap;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease, filter .15s ease;
+}
+.kvsp a.kv-btn:hover { transform: translateY(-1px); }
+.kvsp a.kv-btn--primary {
+  background: linear-gradient(180deg, var(--kv-lime-2), var(--kv-lime));
+  border-color: rgba(0, 0, 0, .18); color: #0a0d07;
+  box-shadow: 0 10px 26px -16px rgba(202, 249, 95, .85);
+}
+.kvsp a.kv-btn--primary:hover { filter: brightness(1.05); }
+.kvsp a.kv-btn--ghost {
+  background: rgba(255, 255, 255, .022);
+  border-color: var(--kv-line); color: var(--kv-soft);
+}
+.kvsp a.kv-btn--ghost:hover { border-color: var(--kv-line-2); background: var(--kv-panel-2); color: var(--kv-text); }
+.kvsp a.kv-btn--sm { padding: 7px 11px; font-size: 12px; border-radius: 8px; }
+.kvsp a.kv-btn--lg { padding: 12px 19px; font-size: 13.5px; border-radius: 10px; }
+
+/* ---------- eyebrows / headings ---------- */
+.kv-eyebrow {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 10px; font-weight: 700; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--kv-lime);
+}
+.kv-eyebrow--dot::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--kv-lime); box-shadow: 0 0 12px rgba(202, 249, 95, .8);
+}
+
+/* ---------- hero ---------- */
+.kv-hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; padding-top: 82px; padding-bottom: 68px; }
+.kv-hero h1 { font-size: clamp(44px, 5.3vw, 68px); line-height: 1.02; letter-spacing: -.045em; margin: 16px 0 22px; }
+.kv-grad {
+  background: linear-gradient(100deg, var(--kv-lime) 10%, #f4ffc9 90%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.kv-hero-sub { font-size: 16px; color: var(--kv-muted); max-width: 560px; line-height: 1.65; }
+.kv-hero-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+.kv-points { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 28px; }
+.kv-points li { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--kv-faint); }
+.kv-points .kv-ic { width: 13px; height: 13px; color: var(--kv-lime); }
+
+.kv-visual { position: relative; min-height: 470px; }
+.kv-mock {
+  position: relative; padding: 18px 20px;
+  background: #10141a; border: 1px solid var(--kv-line);
+  border-radius: 16px; box-shadow: 0 30px 70px -40px rgba(0, 0, 0, .95);
+}
+.kv-mock--profile { width: 86%; z-index: 1; }
+.kv-mock--plan {
+  width: 88%; margin-left: auto; margin-top: -30px; z-index: 2;
+  background: linear-gradient(160deg, #141a21, #10141a);
+  border-color: rgba(202, 249, 95, .18);
+  transform: rotate(-1.2deg);
+}
+.kv-mock-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.kv-label { font-family: var(--kv-mono); font-size: 8.5px; font-weight: 600; letter-spacing: .12em; color: var(--kv-lime); }
+.kv-pill {
+  font-size: 8px; font-weight: 700; letter-spacing: .08em; color: var(--kv-lime);
+  background: var(--kv-lime-soft); border: 1px solid rgba(202, 249, 95, .2);
+  padding: 2px 6px; border-radius: 999px;
+}
+.kv-model { font-family: var(--kv-mono); font-size: 8px; color: var(--kv-faint); letter-spacing: .1em; }
+.kv-mock h3 { font-size: 18px; margin-bottom: 5px; }
+.kv-mock p { font-size: 11.5px; color: var(--kv-muted); }
+.kv-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 12px; }
+.kv-tags span { font-size: 9px; color: var(--kv-muted); border: 1px solid var(--kv-line); background: rgba(255, 255, 255, .025); padding: 2px 7px; border-radius: 5px; }
+.kv-mock-actions { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 14px; }
+.kv-chip-btn { font-size: 9.5px; font-weight: 500; color: var(--kv-muted); border: 1px solid var(--kv-line); border-radius: 999px; padding: 4px 8px; }
+.kv-chip-btn.is-on { color: #0d1108; background: var(--kv-lime); border-color: var(--kv-lime); font-weight: 600; }
+.kv-mock h4 { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--kv-muted); font-weight: 600; margin-bottom: 10px; }
+.kv-plan-steps { display: grid; gap: 7px; }
+.kv-plan-steps li { display: flex; gap: 9px; font-size: 11.5px; line-height: 1.45; color: #c5cdd6; }
+.kv-plan-steps span { font-family: var(--kv-mono); font-size: 8.5px; color: var(--kv-lime); padding-top: 2px; }
+.kv-mock-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--kv-line); font-size: 9.5px; color: var(--kv-faint); }
+.kv-mock-foot span:last-child { color: var(--kv-lime); font-weight: 600; }
+.kv-badge {
+  position: absolute; left: -4px; bottom: 10px; z-index: 3;
+  display: flex; flex-direction: column; gap: 0;
+  padding: 11px 15px; border-radius: 12px;
+  background: linear-gradient(145deg, var(--kv-lime-2), var(--kv-lime));
+  color: #0b0e08; transform: rotate(-3deg);
+  box-shadow: 0 20px 40px -18px rgba(0, 0, 0, .8);
+}
+.kv-badge strong { font-size: 23px; letter-spacing: -.04em; line-height: 1; }
+.kv-badge span { font-size: 8px; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; margin-top: 3px; opacity: .75; }
+
+/* ---------- sections ---------- */
+.kv-section { padding-top: 72px; padding-bottom: 72px; scroll-margin-top: 90px; }
+.kv-sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
+.kv-sec-head h2 { font-size: clamp(28px, 3.3vw, 40px); letter-spacing: -.035em; margin-top: 8px; line-height: 1.1; }
+.kv-sub { max-width: 460px; font-size: 13.5px; color: var(--kv-muted); line-height: 1.65; }
+.kv-sub--left { margin: 14px 0 20px; max-width: 520px; }
+
+.kv-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.kv-step { padding: 24px; border-radius: 16px; border: 1px solid var(--kv-line); background: linear-gradient(180deg, rgba(255, 255, 255, .02), transparent), var(--kv-panel); }
+.kv-num { font-family: var(--kv-mono); font-size: 10px; letter-spacing: .12em; color: var(--kv-lime); }
+.kv-step h3 { font-size: 17px; margin: 14px 0 8px; }
+.kv-step p { font-size: 12.5px; color: var(--kv-muted); line-height: 1.65; }
+
+.kv-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.kv-feature {
+  padding: 22px; border-radius: 16px; border: 1px solid var(--kv-line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .017), transparent), var(--kv-panel);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.kv-feature:hover { transform: translateY(-3px); border-color: rgba(202, 249, 95, .18); }
+.kv-ficon {
+  display: grid; place-items: center; width: 40px; height: 40px;
+  border-radius: 11px; background: var(--kv-lime-soft); color: var(--kv-lime);
+  border: 1px solid rgba(202, 249, 95, .14);
+}
+.kv-ficon .kv-ic { width: 19px; height: 19px; }
+.kv-feature h3 { font-size: 15.5px; margin: 15px 0 7px; }
+.kv-feature p { font-size: 12px; color: var(--kv-muted); line-height: 1.6; }
+
+.kv-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.kv-split h2 { font-size: clamp(28px, 3.2vw, 38px); letter-spacing: -.035em; line-height: 1.12; margin-top: 8px; }
+.kv-checks { display: grid; gap: 9px; margin: 0 0 22px; }
+.kv-checks li { display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; color: var(--kv-soft); }
+.kv-checks .kv-ic { width: 14px; height: 14px; color: var(--kv-lime); margin-top: 2px; }
+.kvsp a.kv-textlink { display: inline-flex; align-items: center; gap: 4px; color: var(--kv-lime); font-size: 12.5px; font-weight: 600; }
+.kvsp a.kv-textlink .kv-ic { width: 13px; height: 13px; }
+.kvsp a.kv-textlink:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.kv-news-panel {
+  padding: 15px; border-radius: 18px; border: 1px solid var(--kv-line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .022), transparent), var(--kv-panel);
+  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, .9);
+  display: grid; gap: 9px;
+}
+.kv-news-head { display: flex; align-items: center; justify-content: space-between; padding: 0 3px 3px; font-size: 10.5px; color: var(--kv-muted); }
+.kv-news-chip {
+  font-size: 8.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+  padding: 3px 7px; border-radius: 999px;
+  color: #d9ff86; background: rgba(202, 249, 95, .11); border: 1px solid rgba(202, 249, 95, .2);
+}
+.kv-news-card { padding: 13px; border-radius: 12px; border: 1px solid var(--kv-line); background: var(--kv-panel-2); }
+.kv-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 10.5px; color: var(--kv-faint); }
+.kv-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--kv-lime); opacity: .75; flex: none; }
+.kv-source { font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--kv-muted); }
+.kv-news-card h4 { font-size: 13.5px; line-height: 1.4; margin: 7px 0 4px; }
+.kv-news-card p { font-size: 11.5px; color: var(--kv-muted); line-height: 1.5; }
+
+.kv-hosting {
+  display: grid; grid-template-columns: 1.25fr .75fr; gap: 36px; align-items: center;
+  padding: 40px; border-radius: 22px; border: 1px solid var(--kv-line);
+  background:
+    radial-gradient(500px 300px at 0% 0%, rgba(127, 196, 255, .06), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, .022), transparent),
+    var(--kv-panel);
+}
+.kv-hosting h2 { font-size: clamp(27px, 3vw, 36px); letter-spacing: -.035em; margin: 8px 0 12px; }
+.kv-host-points { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+.kv-host-points span {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 10px; border-radius: 999px;
+  border: 1px solid var(--kv-line); background: rgba(255, 255, 255, .02);
+  font-size: 10.5px; color: var(--kv-muted);
+}
+.kv-host-points .kv-ic { width: 13px; height: 13px; color: var(--kv-lime); }
+.kv-term { border: 1px solid var(--kv-line); border-radius: 14px; background: #07090c; overflow: hidden; }
+.kv-term-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--kv-line); }
+.kv-term-bar span { width: 8px; height: 8px; border-radius: 50%; background: #2d363f; }
+.kv-term-bar em { margin-left: 6px; font-style: normal; font-family: var(--kv-mono); font-size: 9px; color: var(--kv-faint); }
+.kv-term pre { margin: 0; padding: 17px 15px 6px; overflow-x: auto; background: none; border: 0; border-radius: 0; color: inherit; }
+.kv-term code { font-family: var(--kv-mono); font-size: 11px; line-height: 1.8; color: #cdd6df; background: none; padding: 0; white-space: pre; }
+.kv-term p { padding: 0 15px 15px; font-size: 10.5px; color: var(--kv-faint); }
+
+.kv-cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 28px;
+  padding: 38px 40px; border-radius: 22px;
+  border: 1px solid rgba(202, 249, 95, .18);
+  background:
+    radial-gradient(600px 260px at 85% 50%, rgba(202, 249, 95, .12), transparent 70%),
+    linear-gradient(120deg, rgba(202, 249, 95, .07), rgba(255, 255, 255, .012) 55%, transparent),
+    var(--kv-panel);
+}
+.kv-cta h2 { font-size: clamp(27px, 3vw, 36px); margin: 7px 0; letter-spacing: -.035em; }
+.kv-cta p { font-size: 13px; color: var(--kv-muted); max-width: 540px; }
+.kv-cta-actions { display: flex; gap: 9px; flex-wrap: wrap; flex: none; }
+
+.kv-foot { border-top: 1px solid var(--kv-line); margin-top: 40px; }
+.kv-foot-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 28px; padding-bottom: 28px; }
+.kv-foot p { font-size: 11px; color: var(--kv-faint); }
+.kv-foot-links { display: flex; gap: 18px; }
+.kv-foot-links a { font-size: 11px; color: var(--kv-muted); }
+.kv-foot-links a:hover { color: var(--kv-lime); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1040px) {
+  .kv-hero { grid-template-columns: 1fr; gap: 40px; }
+  .kv-hero-copy { max-width: 660px; }
+  .kv-visual { max-width: 540px; width: 100%; margin: 0 auto; }
+  .kv-split { grid-template-columns: 1fr; gap: 30px; }
+  .kv-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kv-steps { grid-template-columns: 1fr; }
+  .kv-hosting { grid-template-columns: 1fr; }
+}
+@media (max-width: 980px) {
+  .kv-links { display: none; }
+}
+@media (max-width: 760px) {
+  .kv-section { padding-top: 56px; padding-bottom: 56px; }
+  .kv-sec-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .kv-hero { padding-top: 52px; padding-bottom: 44px; }
+  .kv-cta { flex-direction: column; align-items: flex-start; padding: 30px; }
+  .kv-foot-in { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+@media (max-width: 560px) {
+  .kv-wrap { padding: 0 16px; }
+  .kv-hero h1 { font-size: 38px; }
+  .kv-hero-actions .kv-btn { width: 100%; }
+  .kv-visual { display: none; }
+  .kv-features { grid-template-columns: minmax(0, 1fr); }
+  .kv-nav-actions .kv-btn--ghost { display: none; }
+  .kv-term { display: none; }
+  .kv-hosting { padding: 26px; }
+  .kv-cta { padding: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kvsp *, .kvsp *::before, .kvsp *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; }
+}
+</style>
+
+<header class="kv-nav">
+  <div class="kv-wrap kv-nav-in">
+    <a class="kv-brand" href="https://YOUR-APP-URL/">
+      <span class="kv-mark">KV</span>
+      <span class="kv-type"><strong>KVSpeed</strong><small>MULTIPLIER</small></span>
+    </a>
+    <nav class="kv-links" aria-label="Sections">
+      <a href="#kv-how">How it works</a>
+      <a href="#kv-features">Features</a>
+      <a href="#kv-newsroom">Newsroom</a>
+      <a href="#kv-hosting">Hosting</a>
+    </nav>
+    <div class="kv-nav-actions">
+      <a class="kv-btn kv-btn--ghost kv-btn--sm" href="https://YOUR-APP-URL/index.php?r=login">Sign in</a>
+      <a class="kv-btn kv-btn--primary kv-btn--sm" href="https://YOUR-APP-URL/index.php?r=register">Start free</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="kv-hero kv-wrap">
+    <div class="kv-hero-copy">
+      <p class="kv-eyebrow kv-eyebrow--dot">Speed is a system</p>
+      <h1>Multiply what you get done <span class="kv-grad">without multiplying your hours.</span></h1>
+      <p class="kv-hero-sub">KVSpeed turns the skills, projects, and businesses you want to accelerate into focused AI speed plans — then feeds you the automation breakthroughs that make them real.</p>
+      <div class="kv-hero-actions">
+        <a class="kv-btn kv-btn--primary kv-btn--lg" href="https://YOUR-APP-URL/index.php?r=register">
+          <svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg>
+          Build your first profile
+        </a>
+        <a class="kv-btn kv-btn--ghost kv-btn--lg" href="#kv-how">See how it works</a>
+      </div>
+      <ul class="kv-points">
+        <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> 12 strategist prompts built in</li>
+        <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Your own OpenRouter models</li>
+        <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Curated automation news</li>
+      </ul>
+    </div>
+
+    <div class="kv-visual" aria-hidden="true">
+      <div class="kv-mock kv-mock--profile">
+        <div class="kv-mock-top">
+          <span class="kv-label">SPEED PROFILE</span>
+          <span class="kv-pill">ACTIVE</span>
+        </div>
+        <h3>Productized design service</h3>
+        <p>Double delivery capacity without adding hours.</p>
+        <div class="kv-tags"><span>Business</span><span>Delivery</span><span>Offers</span></div>
+        <div class="kv-mock-actions">
+          <span class="kv-chip-btn is-on">80/20 &amp; 99/1</span>
+          <span class="kv-chip-btn">Automate</span>
+          <span class="kv-chip-btn">Delegate</span>
+        </div>
+      </div>
+
+      <div class="kv-mock kv-mock--plan">
+        <div class="kv-mock-top">
+          <span class="kv-label">SPEED PLAN</span>
+          <span class="kv-model">OPENROUTER</span>
+        </div>
+        <h4>Highest-leverage move</h4>
+        <ol class="kv-plan-steps">
+          <li><span>01</span> Package the three most requested deliverables.</li>
+          <li><span>02</span> Replace discovery calls with a scored intake form.</li>
+          <li><span>03</span> Template the audit and hand research to an agent.</li>
+        </ol>
+        <div class="kv-mock-foot">
+          <span>Est. 3.4× throughput</span>
+          <span>Start here →</span>
+        </div>
+      </div>
+
+      <div class="kv-badge"><strong>3.4×</strong><span>leverage per hour</span></div>
+    </div>
+  </section>
+
+  <section class="kv-section kv-wrap" id="kv-how">
+    <div class="kv-sec-head">
+      <div>
+        <p class="kv-eyebrow">How it works</p>
+        <h2>Describe the race. Get the system.</h2>
+      </div>
+      <p class="kv-sub">Three steps from “I should be moving faster” to a plan you can actually run.</p>
+    </div>
+
+    <div class="kv-steps">
+      <article class="kv-step">
+        <span class="kv-num">01</span>
+        <h3>Build a speed profile</h3>
+        <p>Name the thing you want to accelerate and give it context: goal, current state, constraints, tags, target date. The richer the brief, the sharper the plan.</p>
+      </article>
+      <article class="kv-step">
+        <span class="kv-num">02</span>
+        <h3>Send it through a lens</h3>
+        <p>Pick a strategist preset — 80/20, automation, delegation, constraint removal — and your chosen OpenRouter model. Every plan is saved next to the profile.</p>
+      </article>
+      <article class="kv-step">
+        <span class="kv-num">03</span>
+        <h3>Feed the loop</h3>
+        <p>Your newsroom pulls automation and AI breakthroughs, then surfaces the items that match your profile. New ideas land in context, not in another tab.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="kv-section kv-wrap" id="kv-features">
+    <div class="kv-sec-head">
+      <div>
+        <p class="kv-eyebrow">The toolkit</p>
+        <h2>Everything a multiplier needs.</h2>
+      </div>
+      <p class="kv-sub">No dashboards for the sake of dashboards. Just the pieces that turn intent into throughput.</p>
+    </div>
+
+    <div class="kv-features">
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+        <h3>Context-rich profiles</h3>
+        <p>Goal, current state, constraints, tags and a target date. Enough context for the model to stop giving you generic advice.</p>
+      </article>
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
+        <h3>A strategist prompt library</h3>
+        <p>Twelve built-in lenses — 80/20 and 99/1, automation audits, delegation briefs, 30-day sprints — plus presets you write yourself.</p>
+      </article>
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span>
+        <h3>Any OpenRouter model</h3>
+        <p>A live catalogue with search, A–Z, newest and free-first sorting. Bring your own key, or let the workspace supply one.</p>
+      </article>
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <h3>Signals, matched</h3>
+        <p>Each profile watches the newsroom for its own keywords, so relevant automation ideas show up on the profile page.</p>
+      </article>
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H4z"/><path d="M17 8h3v9a2 2 0 0 1-2 2h-1"/><path d="M7 9h7M7 13h7M7 17h4"/></svg></span>
+        <h3>A curated newsroom</h3>
+        <p>Automation, AI, productivity and builder feeds pulled on a schedule, with summaries and a clean link to the source.</p>
+      </article>
+      <article class="kv-feature">
+        <span class="kv-ficon"><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></svg></span>
+        <h3>Plans you keep</h3>
+        <p>Every response is saved with its model, token usage and estimated cost. Copy it, download it as Markdown, or compare runs.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="kv-section kv-wrap" id="kv-newsroom">
+    <div class="kv-split">
+      <div>
+        <p class="kv-eyebrow">The newsroom</p>
+        <h2>Automation intelligence, without the doomscroll.</h2>
+        <p class="kv-sub kv-sub--left">A curated set of feeds — n8n, Zapier, MIT Technology Review, OpenAI, Hugging Face, Hacker News and more — fetched by cron, deduplicated, summarised and stored in your own database.</p>
+        <ul class="kv-checks">
+          <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Headline, summary and source link for every item</li>
+          <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Filter by category, source, or keyword</li>
+          <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Profile-aware matches for cross-pollinating ideas</li>
+          <li><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg> Add or disable sources whenever you like</li>
+        </ul>
+        <a class="kv-textlink" href="https://YOUR-APP-URL/index.php?r=register">Open your newsroom
+          <svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="kv-news-panel">
+        <div class="kv-news-head">
+          <span class="kv-news-chip">Live feed</span>
+          <span>Sample view</span>
+        </div>
+        <article class="kv-news-card">
+          <div class="kv-meta"><span class="kv-dot"></span><span class="kv-source">Automation</span><span>·</span><span>2h ago</span></div>
+          <h4>The automation patterns worth copying this week</h4>
+          <p>Workflow ideas, tooling changes and small systems that compound.</p>
+        </article>
+        <article class="kv-news-card">
+          <div class="kv-meta"><span class="kv-dot"></span><span class="kv-source">AI &amp; Breakthroughs</span><span>·</span><span>5h ago</span></div>
+          <h4>What new model releases actually change for small teams</h4>
+          <p>Capability shifts translated into practical leverage, not benchmarks.</p>
+        </article>
+        <article class="kv-news-card">
+          <div class="kv-meta"><span class="kv-dot"></span><span class="kv-source">Productivity</span><span>·</span><span>1d ago</span></div>
+          <h4>A calmer weekly system for shipping</h4>
+          <p>Fewer priorities, shorter cycles, a scoreboard you will actually update.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="kv-section kv-wrap" id="kv-hosting">
+    <div class="kv-hosting">
+      <div>
+        <p class="kv-eyebrow">Built for boring hosting</p>
+        <h2>Runs on the hosting you already pay for.</h2>
+        <p class="kv-sub kv-sub--left">PHP 8.1+, MySQL or MariaDB, and cron. No Node server, no build pipeline, no container required. Stripe Checkout handles the one recurring membership when you want to gate it.</p>
+        <div class="kv-host-points">
+          <span><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg> MySQL / MariaDB</span>
+          <span><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Cron-ready</span>
+          <span><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg> Stripe Checkout</span>
+          <span><svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg> Your keys stay yours</span>
+        </div>
+      </div>
+      <div class="kv-term">
+        <div class="kv-term-bar"><span></span><span></span><span></span><em>setup</em></div>
+<pre><code>cp config.example.php config.php
+php bin/install.php
+php cron/fetch_feeds.php</code></pre>
+        <p>Plain PHP. Plain SQL. No surprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="kv-section kv-wrap">
+    <div class="kv-cta">
+      <div>
+        <p class="kv-eyebrow">One profile away</p>
+        <h2>Find your next multiplier.</h2>
+        <p>Start with a skill, a project, or the business you are trying to grow. The first plan is a few minutes away.</p>
+      </div>
+      <div class="kv-cta-actions">
+        <a class="kv-btn kv-btn--primary kv-btn--lg" href="https://YOUR-APP-URL/index.php?r=register">
+          <svg class="kv-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg>
+          Start free
+        </a>
+        <a class="kv-btn kv-btn--ghost kv-btn--lg" href="https://YOUR-APP-URL/index.php?r=login">Sign in</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="kv-foot">
+  <div class="kv-wrap kv-foot-in">
+    <a class="kv-brand" href="https://YOUR-APP-URL/">
+      <span class="kv-mark" style="width:30px;height:30px;border-radius:9px;font-size:11px;">KV</span>
+      <span class="kv-type"><strong>KVSpeed</strong><small>MULTIPLIER</small></span>
+    </a>
+    <p>Your keys, your models, your data. No lock-in.</p>
+    <div class="kv-foot-links">
+      <a href="https://YOUR-APP-URL/index.php?r=login">Sign in</a>
+      <a href="https://YOUR-APP-URL/index.php?r=register">Create account</a>
+    </div>
+  </div>
+</footer>
+</div>
+<!-- COPY-END -->
+
+</body>
+</html>

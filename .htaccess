@@ -1,0 +1,27 @@
+Options -Indexes
+DirectoryIndex public/index.php
+
+# If the web root is the project root, send requests into /public.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} !/public/
+  RewriteRule ^$ public/index.php [L]
+  RewriteCond %{REQUEST_URI} !/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Never serve configuration or application source.
+<FilesMatch "^(config\.php|config\.example\.php|README\.md)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+RedirectMatch 403 ^/(app|bin|database|storage|cron)/
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>
